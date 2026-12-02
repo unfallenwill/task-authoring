@@ -1,13 +1,20 @@
 ---
 name: task-authoring
 description: >-
-  Write, refine, review, or split task briefs for people and AI agents. Use for
-  work orders, issue descriptions, prompts that assign a bounded task, and
-  acceptance criteria for delegated work. Examples include “帮我写个任务书”,
-  “优化这个任务 prompt”, “审核这个任务书”, “把需求拆成几个任务”, and
-  “给这个任务补验收标准”. Requests to perform the underlying work, assess a
-  finished deliverable, or define an agent's general operating behavior fall
-  outside this skill.
+  Write, improve, review, or split task briefs: the instructions, scope and
+  acceptance criteria handed to whoever will do the work, a person (contractor,
+  freelancer, vendor, intern) or an AI agent (Claude Code, Codex, ChatGPT). Load
+  it before exploring the codebase or drafting. Use it whenever work is being
+  handed off, even if the word "brief" never appears: a work order, ticket or
+  issue, a one-shot task prompt, a handoff or assignment ("what they need to
+  do"); making vague instructions clearer or tighter; checking a brief before it
+  is sent; adding acceptance criteria or a definition of done; splitting a
+  request into separately assignable tasks. 中文：任务书、任务说明、工单、派单、交接文档、任务
+  prompt、改清楚、收紧、补验收标准、完成标准、拆任务。Not for doing the work itself, judging a finished
+  deliverable, describing finished work (release notes, PR descriptions),
+  choosing whom to hire or which bid to take, or other documents: PRDs, sprint
+  or test plans (排期、测试用例), job descriptions, runbooks, system prompts, agent
+  rules such as CLAUDE.md or skills.
 ---
 
 # Task Authoring

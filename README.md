@@ -6,15 +6,13 @@ The skill writes the brief. It does not perform the task the brief assigns.
 
 ## When to use it
 
-Use it when you are about to hand a bounded piece of work to a person or an agent and want the assignment settled before the work starts. Requests that trigger it, quoted from the skill's description:
+Use it when you are about to hand a bounded piece of work to a person or an agent and want the assignment settled before the work starts. Claude Code loads it on the strength of its description, which covers:
 
-- “帮我写个任务书” (write me a task brief)
-- “优化这个任务 prompt” (improve this task prompt)
-- “审核这个任务书” (review this task brief)
-- “把需求拆成几个任务” (split the requirement into several tasks)
-- “给这个任务补验收标准” (add acceptance criteria to this task)
+- work orders, tickets, issues, handoffs and one-shot task prompts, whether the executor is a person or an agent such as Claude Code, Codex or ChatGPT;
+- making vague instructions clearer or tighter, adding acceptance criteria or a definition of done, checking a brief before it is sent, and splitting a request into separately assignable tasks;
+- the same requests in Chinese, for example “帮我写个任务书”, “优化这个任务 prompt”, “审核这个任务书”, “把需求拆成几个任务” and “给这个任务补验收标准”.
 
-Three kinds of request fall outside the skill: performing the underlying work, assessing a finished deliverable, and defining an agent's general operating behavior.
+It stays out of the way for performing the underlying work, judging a finished deliverable, choosing whom to hire or which bid to take, and describing finished work such as release notes or PR descriptions. Other documents are not task briefs either: PRDs, sprint and test plans, job descriptions, runbooks, system prompts, and agent rules such as CLAUDE.md.
 
 ## What you get
 
